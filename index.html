@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>C. elegans connectome simulator</title>
+<meta name="description" content="Interactive graph-theory simulator of the C. elegans worm nervous system: watch a signal spread by breadth-first search, find shortest paths, count walks and remove neurons, on a ring view and a rotatable 3D worm.">
+<link rel="stylesheet" href="style.css"></head><body><main>
+<h1>C. elegans connectome simulator</h1>
+<canvas id="c" width="900" height="900" aria-label="Ring of neurons"></canvas>
+<aside>
+<p>Set up your experiment first: press <b>Pick on map</b> next to Start, Target or Remove, then click neurons on either view (Remove lets you click several). Nothing runs until you press <b>Send signal</b>. The ring shows connections; the 3D body model below shows where each neuron sits in the worm (drag it to rotate, positions approximate). Each step follows one connection.</p>
+<label>Start <input id="s" list="n" value="PLML"></label> <button class="pk" data-m="s">Pick on map</button><br>
+<label>Target <input id="t" list="n" value="AVBL"></label> <button class="pk" data-m="t">Pick on map</button><br>
+<label>Walk length <select id="k"><option>1<option>2<option selected>3<option>4<option>5</select></label><br>
+<label>Minimum connection weight <select id="m"><option>1<option selected>3<option>5<option>10</select></label><br>
+<label>Remove neurons <input id="r" style="width:150px" placeholder="AVBL AVBR"></label> <button class="pk" data-m="r">Pick on map</button><br>
+<button id="clr">Restore all</button><br><button id="go">▶ Send signal</button>
+<p id="key"></p>
+<datalist id="n"></datalist>
+<p id="out" aria-live="polite"></p>
+</aside><div id="tip"></div><canvas id="w" width="900" height="340" aria-label="Rotatable 3D model of the worm body showing neuron positions"></canvas>
+<div id="vc"><button id="zin" title="Zoom in">＋</button> <button id="zout" title="Zoom out">－</button> <button id="rv">Reset view</button> <button id="sv">Side</button> <button id="tv">Top</button> <button id="sp">Spin</button>
+<small>Drag to rotate · scroll or pinch to zoom · shift-drag or right-drag to pan · double-click to reset</small></div></main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>

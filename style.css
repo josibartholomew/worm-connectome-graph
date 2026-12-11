@@ -1,0 +1,16 @@
+:root{--bg:#eef3f1;--ink:#142b2a;--line:#9db3ae;--hot:#b8326b;--cell:#1f78d1;--sens:#1f78d1;--inter:#8e4fd6;--mot:#1fa65a;--phar:#e0a000;--panel:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1f20;--ink:#dcebe7;--line:#4d6a68;--hot:#ff7bac;--cell:#4fb0ff;--sens:#4fb0ff;--inter:#b78cff;--mot:#4fd98a;--phar:#ffc233;--sens:#4fb0ff;--inter:#b78cff;--mot:#4fd98a;--phar:#ffc233;--panel:#17302f;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0e1f20;--ink:#dcebe7;--line:#4d6a68;--hot:#ff7bac;--cell:#4fb0ff;--panel:#17302f;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:16px;display:flex;flex-wrap:wrap;gap:20px}
+h1{width:100%;margin:0;font:600 28px Georgia,serif}
+canvas{flex:1 1 420px;max-width:100%;aspect-ratio:1;min-width:0;align-self:flex-start;cursor:pointer}
+aside{flex:1 1 280px;min-width:0}
+#w{flex:1 1 100%;max-width:100%;aspect-ratio:900/340;cursor:grab;touch-action:none}
+#tip{position:fixed;pointer-events:none;display:none;z-index:9;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:2px 8px;font:600 13px system-ui}
+input,select,button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:5px 8px;margin:3px 0;max-width:100%}
+input{width:90px}button{cursor:pointer}
+button.pk.on{background:var(--hot);border-color:var(--hot);color:#fff}#go{font-weight:700;margin-top:8px;padding:8px 16px}#go:hover{border-color:var(--hot)}
+#key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}#key span{display:inline-block;margin:0 12px 2px 0;font-size:14px}
+#vc{flex:1 1 100%}#vc small{margin-left:8px;opacity:.75}#vc button{min-width:38px}#vc button.on{background:var(--hot);border-color:var(--hot);color:#fff}
+#out{background:var(--panel);padding:12px;border-radius:8px;overflow-wrap:anywhere;white-space:pre-line}
